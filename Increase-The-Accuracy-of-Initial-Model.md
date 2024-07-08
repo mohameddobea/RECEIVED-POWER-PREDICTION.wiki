@@ -106,5 +106,5 @@ df = pd.DataFrame({
 # Evaluate with 4,000 samples
 train_and_evaluate(df, features, target, sample_size=4000)
 
-
+The Accuracy of this model is: 85.63% 
 ![رابع مودل](https://github.com/mohameddobea/RECEIVED-POWER-PREDICTION/assets/74762084/f90de4a6-8fbe-42bd-a8f6-69d2c8665ad1)
