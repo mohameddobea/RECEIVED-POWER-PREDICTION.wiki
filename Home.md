@@ -1,4 +1,5 @@
 This project focuses on predicting the received signal power (RSRP) in a mobile network using a neural network model. The project involves data preprocessing, feature importance analysis, and model training and evaluation.
+
 Step 1: Data Loading and Exploratory Data Analysis
 1.1 Import Libraries and Load Data
 import pandas as pd
